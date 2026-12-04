@@ -13,6 +13,21 @@ The whole app is about 0.7 MB. It is written in C as an Android NativeActivity: 
 > Pocket Card Club was written entirely by Claude Opus 5.5.
 > For the purpose of copyright, **metric-ambient is the author** of this software.
 
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/cardclub1.png" height="480" alt="Title screen">
+  <img src="screenshots/cardclub2.png" height="480" alt="Main menu">
+</p>
+<p align="center">
+  <img src="screenshots/cardclub3.png" width="760" alt="Texas Hold'em table">
+</p>
+<p align="center">
+  <img src="screenshots/cardclub4.png" height="480" alt="Blackjack">
+  <img src="screenshots/cardclub5.png" height="480" alt="Stats">
+  <img src="screenshots/cardclub6.png" height="480" alt="Achievements">
+</p>
+
 ## Building
 
 Needs clang and lld (with the aarch64 and x86_64 targets), Python 3 with Pillow and NumPy, and a JDK (for `jarsigner`).
